@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="grid">
+        <!-- Live Video Feed -->
+        <div class="card video-card">
+            <div class="card-header">
+                <h2>📹 Live Camera Feed</h2>
+                <div id="detection-indicator" class="indicator safe">
+                    <span class="indicator-dot"></span>
+                    <span class="indicator-text">No Threats Detected</span>
+                </div>
+            </div>
+            <div class="video-container">
+                <img src="{{ url_for('video_feed') }}" class="video-stream" alt="Live Video Feed">
+            </div>
+        </div>
+
+        <!-- Detection Panel -->
+        <div class="card detection-panel">
+            <div class="card-header">
+                <h2>⚠️ Real-Time Detections</h2>
+            </div>
+            <div id="detections-list" class="detections-list">
+                <p class="no-detections">No weapons detected</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Detection Logs -->
+    <div class="card logs-card">
+        <div class="card-header">
+            <h2>📋 Detection Logs</h2>
+            <button id="refresh-logs" class="btn-refresh">🔄 Refresh</button>
+        </div>
+        <div class="table-container">
+            <table class="logs-table">
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>Camera ID</th>
+                        <th>Weapon Type</th>
+                        <th>Confidence</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="logs-tbody">
+                    <tr>
+                        <td colspan="5" class="no-data">No logs available</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

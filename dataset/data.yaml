@@ -1,0 +1,17 @@
+names:
+- Heavy Gun
+- Knife
+- Person
+- Pistol
+- knife
+- pisau
+nc: 6
+roboflow:
+  license: CC BY 4.0
+  project: knife-detection-hgvy2-z4nqf
+  url: https://universe.roboflow.com/darshan-wiz79/knife-detection-hgvy2-z4nqf/dataset/1
+  version: 1
+  workspace: darshan-wiz79
+test: ../test/images
+train: ../train/images
+val: ../valid/images

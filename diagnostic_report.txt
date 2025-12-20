@@ -1,0 +1,13 @@
+AI Weapon Detection - Diagnostic Report
+============================================================
+
+OpenCV: PASS
+File Structure: PASS
+Camera Available: PASS
+Camera Properties: PASS
+Frame Capture: PASS
+YOLO Model: PASS
+Detection: PASS
+Flask Imports: PASS
+
+Total: 8/8 passed
